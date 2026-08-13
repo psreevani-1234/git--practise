@@ -1,3 +1,5 @@
 file3.txt
+changes from first branch
+changes from second branch
 changes from third branch 
-
+changes from fourth branch
